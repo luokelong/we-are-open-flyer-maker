@@ -1,0 +1,8 @@
+{
+  "name": "We Are Open Flyer Maker",
+  "description": "Customize headline, business hours, illustration & print styles",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
